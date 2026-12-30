@@ -1,0 +1,23 @@
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.page,
+.active {
+  width: 36px;
+  height: 36px;
+  border: 2px solid #c4c4c4;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.active {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: #fff;
+}

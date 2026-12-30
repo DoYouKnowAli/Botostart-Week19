@@ -1,0 +1,13 @@
+.input {
+  width: 100%;
+  padding: 13px 16px;
+  border: 2px solid transparent;
+  border-radius: var(--radius);
+  background: var(--field);
+  text-align: right;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--primary);
+}

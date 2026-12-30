@@ -1,0 +1,92 @@
+.wrapper {
+  min-height: 420px;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background: var(--surface);
+}
+
+.table {
+  width: 100%;
+  min-width: 700px;
+  border-collapse: collapse;
+  text-align: right;
+  font-size: 0.9rem;
+}
+
+.table th {
+  padding: 22px 24px;
+  background: var(--field);
+}
+
+.table td {
+  padding: 14px 24px;
+  border-bottom: 1px solid var(--border);
+}
+
+.actions {
+  white-space: nowrap;
+  text-align: left;
+}
+
+.actions button {
+  padding: 4px 8px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.message {
+  padding: 48px 16px;
+  color: var(--muted);
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .wrapper {
+    border: none;
+    background: none;
+  }
+
+  .table {
+    display: block;
+    min-width: 0;
+  }
+
+  .table thead {
+    display: none;
+  }
+
+  .table tbody {
+    display: grid;
+    gap: 12px;
+  }
+
+  .table tr {
+    display: block;
+    padding: 8px 0;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--surface);
+  }
+
+  .table td {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 6px 16px;
+    border: none;
+    overflow-wrap: anywhere;
+  }
+
+  .table td::before {
+    content: attr(data-label);
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  .table .actions,
+  .table .check {
+    justify-content: flex-end;
+  }
+}

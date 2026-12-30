@@ -1,0 +1,28 @@
+.button {
+  width: 100%;
+  padding: 12px 24px;
+  border: none;
+  border-radius: var(--radius);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.primary {
+  background: var(--primary);
+  color: #fff;
+}
+
+.danger {
+  background: var(--danger);
+  color: #fff;
+}
+
+.secondary {
+  background: #dfdfdf;
+  color: #4b4b4b;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}

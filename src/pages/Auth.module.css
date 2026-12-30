@@ -1,0 +1,52 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 32px 16px;
+}
+
+.brand {
+  font-size: 1.4rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  max-width: 430px;
+  margin: auto;
+  padding: 44px 32px 24px;
+  border: 1px solid var(--border);
+  border-radius: 36px;
+  background: var(--surface);
+}
+
+.logo {
+  width: 76px;
+  height: 80px;
+  align-self: center;
+}
+
+.title {
+  margin-bottom: 32px;
+  font-size: 1.25rem;
+  text-align: center;
+}
+
+.error {
+  color: var(--danger);
+  font-size: 0.9rem;
+}
+
+.submit {
+  margin-top: 16px;
+}
+
+.link {
+  align-self: flex-start;
+  color: var(--primary);
+  font-size: 0.9rem;
+  text-decoration: none;
+}

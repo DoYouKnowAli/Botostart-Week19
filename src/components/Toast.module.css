@@ -1,0 +1,10 @@
+.toast {
+  position: fixed;
+  bottom: 24px;
+  left: 24px;
+  padding: 12px 20px;
+  border-radius: var(--radius);
+  background: #2f9e62;
+  color: #fff;
+  animation: fade-up 0.25s ease;
+}
